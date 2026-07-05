@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>今日折扣抽奖</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="lottery-shell">
+      <section class="stage" aria-label="折扣抽奖">
+        <div class="brand-row">
+          <span class="brand-mark">SALE</span>
+          <span class="date-pill" id="todayText">今日专属</span>
+        </div>
+
+        <h1>幸运折扣抽奖</h1>
+        <p class="subtitle">点击按钮，抽出今天的专属优惠。</p>
+
+        <div class="machine" aria-live="polite">
+          <div class="light-ring"></div>
+          <div class="result" id="resultText">几折？</div>
+          <div class="result-note" id="resultNote">准备好了吗</div>
+        </div>
+
+        <div class="discount-strip" id="discountStrip" aria-hidden="true"></div>
+
+        <button class="draw-button" id="drawButton" type="button">
+          <span class="button-icon">★</span>
+          <span id="buttonText">开始抽奖</span>
+        </button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
